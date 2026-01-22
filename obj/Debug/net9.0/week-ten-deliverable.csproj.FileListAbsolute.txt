@@ -1,0 +1,14 @@
+C:\Users\jessi\Projects\BeginnerTool\obj\Debug\net9.0\week-ten-deliverable.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jessi\Projects\BeginnerTool\obj\Debug\net9.0\week-ten-deliverable.AssemblyInfoInputs.cache
+C:\Users\jessi\Projects\BeginnerTool\obj\Debug\net9.0\week-ten-deliverable.AssemblyInfo.cs
+C:\Users\jessi\Projects\BeginnerTool\obj\Debug\net9.0\week-ten-deliverable.csproj.CoreCompileInputs.cache
+C:\Users\jessi\Projects\BeginnerTool\bin\Debug\net9.0\week-ten-deliverable.exe
+C:\Users\jessi\Projects\BeginnerTool\bin\Debug\net9.0\week-ten-deliverable.deps.json
+C:\Users\jessi\Projects\BeginnerTool\bin\Debug\net9.0\week-ten-deliverable.runtimeconfig.json
+C:\Users\jessi\Projects\BeginnerTool\bin\Debug\net9.0\week-ten-deliverable.dll
+C:\Users\jessi\Projects\BeginnerTool\bin\Debug\net9.0\week-ten-deliverable.pdb
+C:\Users\jessi\Projects\BeginnerTool\obj\Debug\net9.0\week-ten-deliverable.dll
+C:\Users\jessi\Projects\BeginnerTool\obj\Debug\net9.0\refint\week-ten-deliverable.dll
+C:\Users\jessi\Projects\BeginnerTool\obj\Debug\net9.0\week-ten-deliverable.pdb
+C:\Users\jessi\Projects\BeginnerTool\obj\Debug\net9.0\week-ten-deliverable.genruntimeconfig.cache
+C:\Users\jessi\Projects\BeginnerTool\obj\Debug\net9.0\ref\week-ten-deliverable.dll

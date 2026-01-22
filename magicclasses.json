@@ -1,0 +1,23 @@
+[
+    {
+        "job": "Cleric",
+        "hitDie": "d8",
+        "hasMagic": "Yes",
+        "magicType": "Divine",
+        "description": "Blessed healer that provides divine buffs to the party."
+    },
+    {
+        "job": "Wizard",
+        "hitDie": "d6",
+        "hasMagic": "Yes",
+        "magicType": "Arcane",
+        "description": "Spellcaster that studies the arcane arts."
+    },
+    {
+        "job": "Bard",
+        "hitDie": "d8",
+        "hasMagic": "Yes",
+        "magicType": "Arcane/Divine",
+        "description": "Charismatic support. Channels magic through performance."
+    }
+]

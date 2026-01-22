@@ -1,0 +1,23 @@
+[
+    {
+        "job": "Fighter",
+        "hitDie": "d10",
+        "hasMagic": null,
+        "magicType": "None",
+        "description": "Versatile warrior. Easily adapts to any battlefield."
+    },
+    {
+        "job": "Rogue",
+        "hitDie": "d8",
+        "hasMagic": null,
+        "magicType": "None",
+        "description": "Skilled and stealthy thief."
+    },
+    {
+        "job": "Monk",
+        "hitDie": "d8",
+        "hasMagic": null,
+        "magicType": "None",
+        "description": "Martial artist with command over their ki."
+    }
+]

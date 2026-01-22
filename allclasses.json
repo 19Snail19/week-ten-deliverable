@@ -1,0 +1,44 @@
+[
+    {
+        "job": "Fighter",
+        "hitDie": "d10",
+        "hasMagic": null,
+        "magicType": "None",
+        "description": "Versatile warrior. Easily adapts to any battlefield."
+    },
+    {
+        "job": "Rogue",
+        "hitDie": "d8",
+        "hasMagic": null,
+        "magicType": "None",
+        "description": "Skilled and stealthy thief."
+    },
+    {
+        "job": "Monk",
+        "hitDie": "d8",
+        "hasMagic": null,
+        "magicType": "None",
+        "description": "Martial artist with command over their ki."
+    },
+    {
+        "job": "Cleric",
+        "hitDie": "d8",
+        "hasMagic": "Yes",
+        "magicType": "Divine",
+        "description": "Blessed healer that provides divine buffs to the party."
+    },
+    {
+        "job": "Wizard",
+        "hitDie": "d6",
+        "hasMagic": "Yes",
+        "magicType": "Arcane",
+        "description": "Spellcaster that studies the arcane arts."
+    },
+    {
+        "job": "Bard",
+        "hitDie": "d8",
+        "hasMagic": "Yes",
+        "magicType": "Arcane/Divine",
+        "description": "Charismatic support. Channels magic through performance."
+    }
+]
